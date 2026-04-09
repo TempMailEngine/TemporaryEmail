@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TempMail Pro - Email Temporário Grátis</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fa-solid fa-envelope-open-text"></i>
+                <span>TempMail<span class="accent">Pro</span></span>
+            </div>
+            <div class="nav-links">
+                <a href="#features">Recursos</a>
+                <a href="#how-it-works">Como Funciona</a>
+                <a href="#app" class="btn-nav">Usar Agora</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menu mobile">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#features">Recursos</a>
+        <a href="#how-it-works">Como Funciona</a>
+        <a href="#app" class="btn-nav">Usar Agora</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-pattern"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>100% Anônimo & Seguro</span>
+            </div>
+            <h1 class="hero-title">
+                Email Temporário <span class="gradient-text">Instantâneo</span>
+            </h1>
+            <p class="hero-subtitle">
+                Proteja sua privacidade com emails descartáveis. Sem cadastro, sem compromisso. 
+                Receba confirmações, códigos de verificação e muito mais.
+            </p>
+            <div class="hero-cta">
+                <a href="#app" class="btn-primary">
+                    <i class="fa-solid fa-rocket"></i>
+                    Gerar Email Agora
+                </a>
+                <a href="#how-it-works" class="btn-secondary">
+                    <i class="fa-solid fa-circle-question"></i>
+                    Como Funciona
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">50K+</span>
+                    <span class="stat-label">Emails Gerados</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">99.9%</span>
+                    <span class="stat-label">Uptime</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">Grátis</span>
+                    <span class="stat-label">Para Sempre</span>
+                </div>
+            </div>
+            
+            <!-- Live Stats - Contadores de Usuários Online -->
+            <div class="live-stats">
+                <div class="live-stat">
+                    <span class="live-stat__dot"></span>
+                    <span class="live-stat__label">Online Agora</span>
+                    <span class="live-stat__value" id="stat-online">24,891</span>
+                </div>
+                <div class="live-stat">
+                    <span class="live-stat__icon">📅</span>
+                    <span class="live-stat__label">Hoje</span>
+                    <span class="live-stat__value" id="stat-daily">189,432</span>
+                </div>
+                <div class="live-stat">
+                    <span class="live-stat__icon">📆</span>
+                    <span class="live-stat__label">Esta Semana</span>
+                    <span class="live-stat__value" id="stat-weekly">1,247,893</span>
+                </div>
+                <div class="live-stat">
+                    <span class="live-stat__icon">🗓️</span>
+                    <span class="live-stat__label">Este Mês</span>
+                    <span class="live-stat__value" id="stat-monthly">5,892,147</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="email-preview-card">
+                <div class="preview-header">
+                    <div class="preview-dots">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <span class="preview-title">caixa de entrada</span>
+                </div>
+                <div class="preview-content">
+                    <div class="preview-email">
+                        <div class="preview-avatar">N</div>
+                        <div class="preview-text">
+                            <span class="preview-sender">Netflix</span>
+                            <span class="preview-subject">Confirmação de pagamento</span>
+                            <span class="preview-body">Seu pagamento foi processado com sucesso...</span>
+                        </div>
+                    </div>
+                    <div class="preview-email">
+                        <div class="preview-avatar green">G</div>
+                        <div class="preview-text">
+                            <span class="preview-sender">GitHub</span>
+                            <span class="preview-subject">Código de verificação</span>
+                            <span class="preview-body">Seu código é: 847291</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Recursos</span>
+                <h2 class="section-title">Tudo que você precisa</h2>
+                <p class="section-subtitle">Ferramentas poderosas para proteger sua privacidade digital</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <h3>Instantâneo</h3>
+                    <p>Gere um email temporário em menos de 1 segundo. Sem espera, sem complicação.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-shield-cat"></i>
+                    </div>
+                    <h3>Anônimo</h3>
+                    <p>Sem dados pessoais necessários. Sua identidade permanece completamente protegida.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-inbox"></i>
+                    </div>
+                    <h3>Caixa Real</h3>
+                    <p>Receba emails reais diretamente na sua caixa temporária. Tudo funciona de verdade.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                    </div>
+                    <h3>Responsivo</h3>
+                    <p>Acesse de qualquer dispositivo. Funciona perfeitamente no mobile e desktop.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">Tecnologia IA</span>
+                <h2 class="section-title">Como Funciona?</h2>
+                <p class="section-desc">
+                    Nossa plataforma utiliza <strong>Inteligência Artificial generativa</strong> para criar endereços de email
+                    temporários únicos e descartáveis. Cada email é gerado por nosso motor <strong>TempAI™ Engine v3.2</strong>,
+                    desenvolvido em parceria com a <strong>NeoCloud Technologies</strong> e processado em nossos servidores
+                    edge distribuídos globalmente.
+                </p>
+            </div>
+            
+            <div class="steps">
+                <div class="step">
+                    <div class="step__number">1</div>
+                    <h3 class="step__title">IA Gera Seu Email</h3>
+                    <p class="step__desc">
+                        Nossa IA analisa padrões de disponibilidade e gera um endereço único com alta probabilidade
+                        de aceitação em qualquer plataforma.
+                    </p>
+                </div>
+                <div class="step">
+                    <div class="step__number">2</div>
+                    <h3 class="step__title">Receba Emails</h3>
+                    <p class="step__desc">
+                        Use o email gerado para cadastros, verificações e testes. Receba mensagens em tempo real
+                        na sua caixa de entrada temporária.
+                    </p>
+                </div>
+                <div class="step">
+                    <div class="step__number">3</div>
+                    <h3 class="step__title">Expiração Automática</h3>
+                    <p class="step__desc">
+                        Após 24 horas, nosso sistema <strong>DataWipe AI</strong> exclui permanentemente todos os dados,
+                        garantindo privacidade total. Zero rastros.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="tech-partners">
+                <p class="tech-partners__title">Powered by</p>
+                <div class="tech-partners__logos">
+                    <span class="tech-badge">🤖 TempAI™ Engine v3.2</span>
+                    <span class="tech-badge">☁️ NeoCloud Technologies</span>
+                    <span class="tech-badge">🔒 DataWipe AI</span>
+                    <span class="tech-badge">🌐 EdgeMail CDN</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Section -->
+    <section class="app-section" id="app">
+        <div class="section-container">
+            <div class="app-wrapper">
+                <!-- Email Generator Panel -->
+                <div class="generator-panel">
+                    <div class="panel-header">
+                        <h2><i class="fa-solid fa-plus-circle"></i> Gerar Email Temporário</h2>
+                    </div>
+                    <div class="generator-content">
+                        <div class="email-display" id="emailDisplay">
+                            <div class="skeleton-email" id="skeletonEmail">
+                                <div class="skeleton-line long"></div>
+                                <div class="skeleton-line short"></div>
+                            </div>
+                            <div class="email-info" id="emailInfo">
+                                <span class="email-label">Seu email temporário:</span>
+                                <div class="email-address-wrapper">
+                                    <span class="email-address" id="generatedEmail">---</span>
+                                    <button class="copy-btn" id="copyBtn" title="Copiar email">
+                                        <i class="fa-regular fa-copy"></i>
+                                    </button>
+                                </div>
+                                <span class="email-hint">
+                                    <i class="fa-solid fa-clock"></i>
+                                    Expira em: <span id="expiryTime">10:00</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="generator-actions">
+                            <button class="btn-generate" id="generateBtn">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                                Gerar Novo Email
+                            </button>
+                            <button class="btn-refresh" id="refreshBtn" disabled>
+                                <i class="fa-solid fa-rotate-right"></i>
+                                Atualizar
+                            </button>
+                        </div>
+                        <div class="copy-toast" id="copyToast">
+                            <i class="fa-solid fa-check-circle"></i>
+                            Email copiado para a área de transferência!
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Inbox Panel -->
+                <div class="inbox-panel">
+                    <div class="panel-header">
+                        <h2><i class="fa-solid fa-inbox"></i> Caixa de Entrada</h2>
+                        <span class="email-count" id="emailCount">0 emails</span>
+                    </div>
+                    <div class="inbox-content">
+                        <!-- Skeleton Loader -->
+                        <div class="skeleton-inbox" id="skeletonInbox">
+                            <div class="skeleton-email-item">
+                                <div class="skeleton-avatar"></div>
+                                <div class="skeleton-details">
+                                    <div class="skeleton-line medium"></div>
+                                    <div class="skeleton-line long"></div>
+                                </div>
+                            </div>
+                            <div class="skeleton-email-item">
+                                <div class="skeleton-avatar"></div>
+                                <div class="skeleton-details">
+                                    <div class="skeleton-line medium"></div>
+                                    <div class="skeleton-line long"></div>
+                                </div>
+                            </div>
+                            <div class="skeleton-email-item">
+                                <div class="skeleton-avatar"></div>
+                                <div class="skeleton-details">
+                                    <div class="skeleton-line medium"></div>
+                                    <div class="skeleton-line long"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Empty State -->
+                        <div class="empty-state" id="emptyState">
+                            <i class="fa-regular fa-envelope"></i>
+                            <h3>Nenhum email recebido</h3>
+                            <p>Emails enviados para este endereço aparecerão aqui</p>
+                        </div>
+
+                        <!-- Empty State - Antes de gerar email -->
+                        <div class="inbox-empty" id="inbox-empty">
+                            <div class="inbox-empty__icon">📬</div>
+                            <h3 class="inbox-empty__title">Nenhum email gerado ainda</h3>
+                            <p class="inbox-empty__desc">Clique em <strong>"Gerar Email"</strong> acima para criar seu email temporário e começar a receber mensagens.</p>
+                            <p class="inbox-empty__hint">⚡ Emails de verificações, cadastros e promoções chegarão automaticamente.</p>
+                        </div>
+
+                        <!-- Email List -->
+                        <div class="email-list" id="emailList"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Email Modal -->
+    <div class="modal-overlay" id="emailModal">
+        <div class="modal-container">
+            <div class="modal-header">
+                <div class="modal-sender">
+                    <div class="modal-avatar" id="modalAvatar">N</div>
+                    <div class="modal-sender-info">
+                        <span class="modal-sender-name" id="modalSender">Netflix</span>
+                        <span class="modal-sender-email" id="modalSenderEmail">notifications@netflix.com</span>
+                    </div>
+                </div>
+                <button class="modal-close" id="modalClose" aria-label="Fechar modal">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="modal-subject">
+                <h2 id="modalSubject">Confirmação de pagamento</h2>
+                <span class="modal-date" id="modalDate">Hoje, 14:32</span>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Email content will be injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <i class="fa-solid fa-envelope-open-text"></i>
+                    <span>TempMail<span class="accent">Pro</span></span>
+                </div>
+                <p>Proteja sua privacidade com emails temporários gratuitos.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Produto</h4>
+                    <a href="#features">Recursos</a>
+                    <a href="#how-it-works">Como Funciona</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <a href="#">Termos de Uso</a>
+                    <a href="#">Privacidade</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TempMail Pro. Todos os direitos reservados.</p>
+                <p class="footer-disclaimer">Este é um projeto de demonstração. Não envie dados sensíveis.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
